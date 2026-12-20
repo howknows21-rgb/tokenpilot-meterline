@@ -1,0 +1,11 @@
+# Unit economics
+
+All figures below are planning assumptions, not observed Meterline performance. A converted customer is a company that signs an annual committed-capacity contract. Assume $60,000 annual contract value (ACV), 70% gross margin after provider capacity and delivery costs, and therefore $42,000 annual gross profit. A 12-month payback ceiling implies a fully loaded CAC no greater than $42,000; a healthier target is $10,000–$15,000.
+
+The organic channels in GTM have different costs. Hacker News and community posts may require 8–12 engineering/marketing hours; at an assumed $75/hour, a launch costs $600–$900. Worked examples and technical content may take 12 hours ($900). Direct outreach to 30 leads may take 6 hours ($450). Customer interviews may take 5 hours ($375). These are labor costs, not cash media spend. If these activities collectively produce 100 completed reports, blended cost per report is roughly $23–$27. If 10 users book a call, cost per booked call is $230–$270.
+
+For a $60,000 ACV contract, assume 5% of completed reports book a call and 20% of calls become customers. That yields 1 customer per 100 completed reports (100 × 5% × 20%). At $25 blended cost per report, CAC is approximately $2,500, before sales labor. Even allowing $5,000 in sales and solution-engineering cost, CAC remains below the $10,000–$15,000 target. These rates must be validated; the high-savings threshold should be a qualification signal, not a promise.
+
+To reach $1M ARR in 18 months at $60,000 ACV requires about 17 active customers. At a 1% report-to-customer conversion rate, Meterline needs 1,700 completed reports, or about 95 per month. If average monthly traffic produces 40% completed reports, that implies 238 qualified visits/month. The funnel is plausible only if the calculator reaches engineers already paying meaningful API bills and Meterline can deliver capacity, support and contract economics that meet their needs.
+
+The most important sensitivity is qualified traffic and sales conversion, not the calculator's raw visitor count. If only 0.2% of completed reports become customers, the requirement rises to 8,500 reports. Meterline should instrument source, spend band, report savings, call booking, sales qualification and closed-won ACV before scaling distribution.

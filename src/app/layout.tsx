@@ -1,0 +1,3 @@
+import type { Metadata } from "next";import "./globals.css";
+export const metadata:Metadata={title:"TokenPilot — LLM Cost Optimizer",description:"Find cheaper models and pricing levers for your LLM workload. Free, instant cost analysis.",openGraph:{title:"TokenPilot — LLM Cost Optimizer",description:"Find cheaper models and reduce your LLM API bill.",type:"website"},twitter:{card:"summary_large_image",title:"TokenPilot — LLM Cost Optimizer",description:"Free LLM workload cost analysis."}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
